@@ -1,0 +1,9 @@
+.headshot-img {
+    max-height: 25vw;
+}
+
+.headshot-caption {
+    padding-top: 1em;
+    font-family: var(--text-font-family-secondary);
+    color: var(--text-color-primary);
+}

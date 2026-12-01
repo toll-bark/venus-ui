@@ -1,17 +1,12 @@
-import headshot from "./headshot.png";
+import { Headshot } from "./headshot/headshot";
 import logo from "./aca-removebg.png";
 
 export function Landing() {
   return (
-    <main className="flex items-center justify-center pt-16 pb-4">
+    <main className="landing-app flex items-center justify-center pt-16 pb-4">
       <div className="flex-1 flex flex-col items-center gap-16 min-h-0">
         <header className="flex flex-col items-center gap-9">
-          <div className="w-[500px] max-w-[100vw] p-4">
-            <img 
-              src={headshot}
-              alt="headshot latest"
-            />
-          </div>
+          <Headshot />
           <div id="name">
             Mason Hicks
           </div>
