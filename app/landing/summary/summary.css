@@ -1,0 +1,17 @@
+.summary {
+    font-family: var(--text-font-family-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.role {
+    font-weight: bold;
+    color: var(--text-color-primary);
+}
+
+.roleData {
+    font-size: 0.9em;
+    color: var(--text-color-secondary);
+}

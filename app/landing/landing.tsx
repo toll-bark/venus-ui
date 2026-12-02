@@ -1,78 +1,89 @@
 import { Headshot } from "./headshot/headshot";
+import { Summary } from "./summary/summary"
 import logo from "./aca-removebg.png";
+import "./landing.css"
 
 export function Landing() {
   return (
-    <main className="landing-app flex items-center justify-center pt-16 pb-4">
-      <div className="flex-1 flex flex-col items-center gap-16 min-h-0">
-        <header className="flex flex-col items-center gap-9">
-          <Headshot />
-          <div id="name">
-            Mason Hicks
+    <main className="landing-app flex items-center justify-center">
+      <div className="content flex flex-row items-center min-h-0">
+        <div className="lhs">
+          <div className="display-column">
+            <Headshot />
+            <Summary />
           </div>
-          <div id="introduction"
-              className="w-[80vw] max-w-[750px]">
-            Hey! I'm a software engineer with experience building and shipping microservices.
-            Outside of work you'll see me architecting microservices and learning how to build
-            software for low-latency trading systems. Right now I'm based in Durham, NC. I'm not 
-            looking for work but you should keep a tab on my projects because I'm the best.
-          </div>
-        </header>
-        <div className="w-[80vw] max-w-[750px]"
-            style={{
-              display:"flex",
-              flexDirection:"column"
-            }}>
-          <div id="work" style={
-            {
-              display:"flex", 
-              flexDirection:"row",
-              justifyContent:"center"
-            }
-          }>
-            <div className="w-[100px]">
-              <img
-                src={logo}
-                alt="ACA Group logo"
-              />
+        </div>
+        <div className="rhs">
+          <div className="display-column">
+            <div id="name">
+              Mason Hicks
             </div>
-            <div className="w-[1em]" />
-            <div style={{
-              display:"flex",
-              flexDirection:"column",
-              justifyContent:"center"
-            }}>
-              <p>Associate Product Engineer</p>
-              <p>ACA Group · July 2026 - Present</p>
-              <p>Durham, NC, United States · Hybrid</p>
+            <div id="introduction"
+                className="w-[80vw] max-w-[750px]">
+              Hey! I'm a software engineer with experience building and shipping microservices.
+              Outside of work you'll see me architecting microservices and learning how to build
+              software for low-latency trading systems. Right now I'm based in Durham, NC. I'm not 
+              looking for work but you should keep a tab on my projects because I'm the best.
             </div>
-          </div>
-          <div className="h-[2em]" />
-          <div style={{
-            display:"flex",
-            justifyContent:"center"
-          }}>
-            <div id="contact"
+            <div className="w-[80vw] max-w-[750px]"
                 style={{
                   display:"flex",
                   flexDirection:"column"
                 }}>
-              <p><span>Email: </span>
-                <a href="mailto:mason@hicksm.dev" style={{
-                  color:"blue",
-                  textDecoration:"underline"
+              <div id="work" style={
+                {
+                  display:"flex", 
+                  flexDirection:"row",
+                  justifyContent:"flex-start"
+                }
+              }>
+                <div className="w-[100px]">
+                  <img
+                    src={logo}
+                    alt="ACA Group logo"
+                  />
+                </div>
+                <div className="w-[1em]" />
+                <div style={{
+                  display:"flex",
+                  flexDirection:"column",
+                  justifyContent:"center"
                 }}>
-                  mason@hicksm.dev
-                </a>
-              </p>
-              <p><span>GitHub: </span>
-                <a href="https://www.github.com/toll-bark" style={{
-                  color:"blue",
-                  textDecoration:"underline"
-                }}>
-                  toll-bark
-                </a>
-              </p>
+                  <p>Associate Product Engineer</p>
+                  <p>ACA Group · July 2026 - Present</p>
+                  <p>Durham, NC, United States · Hybrid</p>
+                </div>
+              </div>
+              <div className="h-[2em]" />
+              <div style={{
+                display:"flex",
+                justifyContent:"space-between"
+              }}>
+                <div id="contact"
+                    style={{
+                      display:"flex",
+                      flexDirection:"row",
+                      justifyContent:"space-between",
+                      gap:"5em"
+                    }}>
+                  <p><span>Email: </span>
+                    <a href="mailto:mason@hicksm.dev" style={{
+                      color:"blue",
+                      textDecoration:"underline"
+                    }}>
+                      mason@hicksm.dev
+                    </a>
+                  </p>
+                  <p><span>GitHub: </span>
+                    <a href="https://www.github.com/toll-bark" style={{
+                      color:"blue",
+                      textDecoration:"underline"
+                    }}>
+                      toll-bark
+                    </a>
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
