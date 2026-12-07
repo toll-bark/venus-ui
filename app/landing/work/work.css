@@ -1,0 +1,16 @@
+#work {
+    display: flex; 
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+#work-logo {
+    width: 6.25rem;
+    margin-right: 1rem;
+}
+
+#work-data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

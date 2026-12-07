@@ -1,0 +1,4 @@
+Hey! I'm a software engineer with experience building and shipping microservices.
+Outside of work you'll see me architecting microservices and learning how to build
+software for low-latency trading systems. Right now I'm based in Durham, NC. I'm not 
+looking for work but you should keep a tab on my projects because I'm the best.
